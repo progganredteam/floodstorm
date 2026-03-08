@@ -11,14 +11,14 @@
 > অবৈধভাবে অন্য কোনো সার্ভারে ব্যবহার করলে আইনি শাস্তি হতে পারে।
 
 ## Installation & Usage
-
+```js
     # প্রজেক্ট সেটআপ ও ডিপেন্ডেন্সি ইনস্টল করো
     npm init -y
     npm install axios
 
     # টেস্ট চালাও
     node dos-flood.js
-
+```
 ## Key Features
 
 - Multi-process – Node.js cluster দিয়ে CPU এর সব কোর ব্যবহার করে
@@ -30,12 +30,12 @@
 - Performance optimized – উচ্চ সকেট লিমিট সহ কাস্টম axios কনফিগ
 
 ## Customization Options
-
+```js
     // এই অংশটা তোমার প্রয়োজন অনুযায়ী পরিবর্তন করো
     const TARGET_URL           = 'http://localhost:3000';   // তোমার টেস্ট সার্ভার
     const REQUESTS_PER_SECOND  = 1000;                     // লোড বাড়াতে এই সংখ্যা বাড়াও
     const DURATION             = 30;                       // কত সেকেন্ড চলবে
-
+```
 ## Expected Impact (Local Testing Only)
 
 - আধুনিক ৮-কোর মেশিনে সহজেই ৮০০০–১৫০০০+ RPS
@@ -53,3 +53,4 @@
 **PROGGAN — Ethical Research & Red Team Operations**
 
 Offensive Security Division • Authorized Testing Only
+
