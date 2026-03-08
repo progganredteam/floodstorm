@@ -1,6 +1,11 @@
-# PROGGAN RedTeam — Advanced HTTP Stress Testing Tool
+<div align="center">
+  <img src="logo-redteam.svg" alt="PROGGAN RedTeam" width="500"/>
+  
+  # PROGGAN RedTeam
+  ### Advanced HTTP Stress Testing Tool
+</div>
 
-একটি শক্তিশালী, মাল্টি-প্রসেস HTTP POST ফ্লাড টুল — Node.js ক্লাস্টার ব্যবহার করে CPU এর সব কোর কাজে লাগিয়ে সর্বোচ্চ RPS প্রদান করে।
+একটি শক্তিশালী, মাল্টি-প্রসেস HTTP POST ফ্লাড টুল — Node.js ক্লাস্টার ব্যবহার করে CPU এর সব কোর কাজে লাগিয়ে সর্বোচ্চ RPS প্রদান করে।  
 শুধুমাত্র নিজের সার্ভার বা অনুমতিপ্রাপ্ত সিস্টেমে লোড টেস্টিংয়ের জন্য।
 
 > অবৈধভাবে অন্য কোনো সার্ভারে ব্যবহার করলে আইনি শাস্তি হতে পারে।
@@ -46,4 +51,5 @@
 ---
 
 **PROGGAN — Ethical Research & Red Team Operations**
+
 Offensive Security Division • Authorized Testing Only
